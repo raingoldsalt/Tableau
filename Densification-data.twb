@@ -1,0 +1,614 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20233.24.0202.1238                               -->
+<workbook original-version='18.1' source-build='2023.3.3 (20233.24.0202.1238)' source-platform='mac' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <_.fcp.AnimationOnByDefault.true...AnimationOnByDefault />
+    <_.fcp.MarkAnimation.true...MarkAnimation />
+    <_.fcp.ObjectModelEncapsulateLegacy.true...ObjectModelEncapsulateLegacy />
+    <_.fcp.ObjectModelTableType.true...ObjectModelTableType />
+    <_.fcp.SchemaViewerObjectModel.true...SchemaViewerObjectModel />
+    <SheetIdentifierTracking />
+    <WindowsPersistSimpleIdentifiers />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <_.fcp.AnimationOnByDefault.false...style>
+    <_.fcp.AnimationOnByDefault.false..._.fcp.MarkAnimation.true...style-rule element='animation'>
+      <_.fcp.AnimationOnByDefault.false...format attr='animation-on' value='ao-on' />
+    </_.fcp.AnimationOnByDefault.false..._.fcp.MarkAnimation.true...style-rule>
+  </_.fcp.AnimationOnByDefault.false...style>
+  <datasources>
+    <datasource caption='Sheet1 (Densification-data)' inline='true' name='federated.0cbuu110miqhlq0zm6v9n14ea347' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Densification-data' name='excel-direct.0x49hbg0pjwpwb1h5kmjf1prh8na'>
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='/Users/junkang/Downloads/College of Wooster/Data Visualization/workfile/Densification-data.xlsx' interpretationMode='0' password='' server='' validate='no' />
+          </named-connection>
+        </named-connections>
+        <_.fcp.ObjectModelEncapsulateLegacy.false...relation connection='excel-direct.0x49hbg0pjwpwb1h5kmjf1prh8na' name='Sheet1' table='[Sheet1$]' type='table'>
+          <columns gridOrigin='A1:C3:no:A1:C3:0' header='yes' outcome='6'>
+            <column datatype='string' name='Point' ordinal='0' />
+            <column datatype='integer' name='x' ordinal='1' />
+            <column datatype='integer' name='y' ordinal='2' />
+          </columns>
+        </_.fcp.ObjectModelEncapsulateLegacy.false...relation>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...relation connection='excel-direct.0x49hbg0pjwpwb1h5kmjf1prh8na' name='Sheet1' table='[Sheet1$]' type='table'>
+          <columns gridOrigin='A1:C3:no:A1:C3:0' header='yes' outcome='6'>
+            <column datatype='string' name='Point' ordinal='0' />
+            <column datatype='integer' name='x' ordinal='1' />
+            <column datatype='integer' name='y' ordinal='2' />
+          </columns>
+        </_.fcp.ObjectModelEncapsulateLegacy.true...relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='context'>0</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:C3:no:A1:C3:0&quot;</attribute>
+              <attribute datatype='boolean' name='header'>true</attribute>
+              <attribute datatype='integer' name='outcome'>6</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Point</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Point]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Point</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LKO_RKR_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_B0B28A7214664553B7959868017B2EDC]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>x</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[x]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>x</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_B0B28A7214664553B7959868017B2EDC]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>y</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[y]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>y</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_B0B28A7214664553B7959868017B2EDC]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <_.fcp.ObjectModelTableType.true...column caption='Sheet1' datatype='table' name='[__tableau_internal_object_id__].[Sheet1_B0B28A7214664553B7959868017B2EDC]' role='measure' type='quantitative' />
+      <column caption='X' datatype='integer' name='[x]' role='measure' type='quantitative' />
+      <column caption='Y' datatype='integer' name='[y]' role='measure' type='quantitative' />
+      <layout _.fcp.SchemaViewerObjectModel.false...dim-percentage='0.5' _.fcp.SchemaViewerObjectModel.false...measure-percentage='0.4' dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;South Korea&quot;' />
+      </semantic-values>
+      <_.fcp.ObjectModelEncapsulateLegacy.true...object-graph>
+        <objects>
+          <object caption='Sheet1' id='Sheet1_B0B28A7214664553B7959868017B2EDC'>
+            <properties context=''>
+              <relation connection='excel-direct.0x49hbg0pjwpwb1h5kmjf1prh8na' name='Sheet1' table='[Sheet1$]' type='table'>
+                <columns gridOrigin='A1:C3:no:A1:C3:0' header='yes' outcome='6'>
+                  <column datatype='string' name='Point' ordinal='0' />
+                  <column datatype='integer' name='x' ordinal='1' />
+                  <column datatype='integer' name='y' ordinal='2' />
+                </columns>
+              </relation>
+            </properties>
+          </object>
+        </objects>
+      </_.fcp.ObjectModelEncapsulateLegacy.true...object-graph>
+    </datasource>
+    <datasource caption='Sheet1+ (Multiple Connections)' inline='true' name='federated.0a0hvw70o8no1i11jel7t0cnorlf' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Densification-data' name='excel-direct.1tugcvr097pflk11hwrh61xv0xqu'>
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='/Users/junkang/Downloads/College of Wooster/Data Visualization/workfile/Densification-data.xlsx' interpretationMode='0' password='' server='' validate='no' />
+          </named-connection>
+          <named-connection caption='Clipboard_20240307T081306' name='Clipboard_20240307T081306'>
+            <connection class='textscan' directory='/Users/junkang/Documents/내 Tableau 리포지토리/데이터 원본' filename='Clipboard_20240307T081306.txt' />
+          </named-connection>
+        </named-connections>
+        <_.fcp.ObjectModelEncapsulateLegacy.false...relation join='inner' type='join'>
+          <clause type='join'>
+            <expression op='='>
+              <expression op='1' />
+              <expression op='1' />
+            </expression>
+          </clause>
+          <relation connection='excel-direct.1tugcvr097pflk11hwrh61xv0xqu' name='Sheet1' table='[Sheet1$]' type='table'>
+            <columns gridOrigin='A1:C3:no:A1:C3:0' header='yes' outcome='6'>
+              <column datatype='string' name='Point' ordinal='0' />
+              <column datatype='integer' name='x' ordinal='1' />
+              <column datatype='integer' name='y' ordinal='2' />
+            </columns>
+          </relation>
+          <relation connection='Clipboard_20240307T081306' name='Clipboard_20240307T081306.txt' table='[Clipboard_20240307T081306#txt]' type='table'>
+            <columns character-set='UTF-8' header='yes' locale='ko_KR'>
+              <column datatype='integer' name='Extrapoints' ordinal='0' />
+            </columns>
+          </relation>
+        </_.fcp.ObjectModelEncapsulateLegacy.false...relation>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...relation join='inner' type='join'>
+          <clause type='join'>
+            <expression op='='>
+              <expression op='1' />
+              <expression op='1' />
+            </expression>
+          </clause>
+          <relation connection='excel-direct.1tugcvr097pflk11hwrh61xv0xqu' name='Sheet1' table='[Sheet1$]' type='table'>
+            <columns gridOrigin='A1:C3:no:A1:C3:0' header='yes' outcome='6'>
+              <column datatype='string' name='Point' ordinal='0' />
+              <column datatype='integer' name='x' ordinal='1' />
+              <column datatype='integer' name='y' ordinal='2' />
+            </columns>
+          </relation>
+          <relation connection='Clipboard_20240307T081306' name='Clipboard_20240307T081306.txt' table='[Clipboard_20240307T081306#txt]' type='table'>
+            <columns character-set='UTF-8' header='yes' locale='ko_KR'>
+              <column datatype='integer' name='Extrapoints' ordinal='0' />
+            </columns>
+          </relation>
+        </_.fcp.ObjectModelEncapsulateLegacy.true...relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='context'>0</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:C3:no:A1:C3:0&quot;</attribute>
+              <attribute datatype='boolean' name='header'>true</attribute>
+              <attribute datatype='integer' name='outcome'>6</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[Clipboard_20240307T081306.txt]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;ko&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;₩&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;ko_KR&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Point</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Point]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Point</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LKO_RKR_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_45339FD6E69442A2BE02A85B8D0AEF9D]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>x</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[x]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>x</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_45339FD6E69442A2BE02A85B8D0AEF9D]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>y</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[y]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>y</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_45339FD6E69442A2BE02A85B8D0AEF9D]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Extrapoints</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Extrapoints]</local-name>
+            <parent-name>[Clipboard_20240307T081306.txt]</parent-name>
+            <remote-alias>Extrapoints</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Sheet1_45339FD6E69442A2BE02A85B8D0AEF9D]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Spacing' datatype='real' name='[Calculation_5795288358241677314]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='(3-1)/({ FIXED: MAX([Extrapoints])} - 1)' />
+      </column>
+      <column caption='Densified X' datatype='real' name='[Calculation_5795288358242787332]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='([Extrapoints]+3.5)*[Calculation_5795288358241677314]' />
+      </column>
+      <column caption='Densified Y' datatype='real' name='[Calculation_5795288358243237893]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='[Calculation_5795288358242787332]^3' />
+      </column>
+      <_.fcp.ObjectModelTableType.true...column caption='Sheet1' datatype='table' name='[__tableau_internal_object_id__].[Sheet1_45339FD6E69442A2BE02A85B8D0AEF9D]' role='measure' type='quantitative' />
+      <column caption='X' datatype='integer' name='[x]' role='measure' type='quantitative' />
+      <column caption='Y' datatype='integer' name='[y]' role='measure' type='quantitative' />
+      <layout _.fcp.SchemaViewerObjectModel.false...dim-percentage='0.5' _.fcp.SchemaViewerObjectModel.false...measure-percentage='0.4' dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;South Korea&quot;' />
+      </semantic-values>
+      <_.fcp.ObjectModelEncapsulateLegacy.true...object-graph>
+        <objects>
+          <object caption='Sheet1' id='Sheet1_45339FD6E69442A2BE02A85B8D0AEF9D'>
+            <properties context=''>
+              <relation join='inner' type='join'>
+                <clause type='join'>
+                  <expression op='='>
+                    <expression op='1' />
+                    <expression op='1' />
+                  </expression>
+                </clause>
+                <relation connection='excel-direct.1tugcvr097pflk11hwrh61xv0xqu' name='Sheet1' table='[Sheet1$]' type='table'>
+                  <columns gridOrigin='A1:C3:no:A1:C3:0' header='yes' outcome='6'>
+                    <column datatype='string' name='Point' ordinal='0' />
+                    <column datatype='integer' name='x' ordinal='1' />
+                    <column datatype='integer' name='y' ordinal='2' />
+                  </columns>
+                </relation>
+                <relation connection='Clipboard_20240307T081306' name='Clipboard_20240307T081306.txt' table='[Clipboard_20240307T081306#txt]' type='table'>
+                  <columns character-set='UTF-8' header='yes' locale='ko_KR'>
+                    <column datatype='integer' name='Extrapoints' ordinal='0' />
+                  </columns>
+                </relation>
+              </relation>
+            </properties>
+          </object>
+        </objects>
+      </_.fcp.ObjectModelEncapsulateLegacy.true...object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Sheet 1'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Sheet1+ (Multiple Connections)' name='federated.0a0hvw70o8no1i11jel7t0cnorlf' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0a0hvw70o8no1i11jel7t0cnorlf'>
+            <column caption='Spacing' datatype='real' name='[Calculation_5795288358241677314]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='(3-1)/({ FIXED: MAX([Extrapoints])} - 1)' />
+            </column>
+            <column caption='Densified X' datatype='real' name='[Calculation_5795288358242787332]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='([Extrapoints]+3.5)*[Calculation_5795288358241677314]' />
+            </column>
+            <column caption='Densified Y' datatype='real' name='[Calculation_5795288358243237893]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='[Calculation_5795288358242787332]^3' />
+            </column>
+            <column datatype='integer' name='[Extrapoints]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_5795288358242787332]' derivation='None' name='[none:Calculation_5795288358242787332:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_5795288358243237893]' derivation='None' name='[none:Calculation_5795288358243237893:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+          </pane>
+        </panes>
+        <rows>[federated.0a0hvw70o8no1i11jel7t0cnorlf].[none:Calculation_5795288358243237893:qk]</rows>
+        <cols>[federated.0a0hvw70o8no1i11jel7t0cnorlf].[none:Calculation_5795288358242787332:qk]</cols>
+      </table>
+      <simple-id uuid='{64D9D979-9CDF-4183-974D-BB4DF05F83E3}' />
+    </worksheet>
+  </worksheets>
+  <windows source-height='51'>
+    <window class='worksheet' maximized='true' name='Sheet 1'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{FE7C5D9A-AC3C-4FF5-83F7-74879714277C}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='384' name='Sheet 1' width='384'>
+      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
+      oRQAIiIO9f8B0mBf1YwKiqwAAAAASUVORK5CYII=
+    </thumbnail>
+  </thumbnails>
+</workbook>
